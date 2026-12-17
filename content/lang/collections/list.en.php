@@ -12,6 +12,9 @@ $LANG['SEARCH_RES_LIST'] = 'Search Results (List)';
 $LANG['NAV_SPECIMEN_LIST'] = 'Specimen Records';
 $LANG['TABLE_DISPLAY'] = 'Table Display';
 $LANG['LIST_DISPLAY'] = 'List Display';
+$LANG['ALL_COLLECTIONS'] = 'All Collections';
+$LANG['ALL_SPECIMEN_COLLECTIONS'] = 'All Specimens';
+$LANG['ALL_OBSERVATION_COLLECTIONS'] = 'All Observations';
 $LANG['SHOW_ALL'] = 'show all';
 $LANG['DATASET'] = 'Dataset';
 $LANG['TAXA'] = 'Taxa';
@@ -31,10 +34,14 @@ $LANG['SCINAME'] = 'Scientific Name';
 $LANG['COLLECTOR'] = 'Collector';
 $LANG['NUMBER'] = 'Collector Number';
 $LANG['EVENT_DATE'] = 'Date';
+$LANG['EVENT_TIME'] = 'Event Time';
 $LANG['COUNTRY'] = 'Country';
 $LANG['STATE_PROVINCE'] = 'State/Province';
 $LANG['COUNTY'] = 'County';
 $LANG['ELEVATION'] = 'Elevation';
+$LANG['FORMATION'] = 'Formation';
+$LANG['EARLY_INT'] = 'Early Interval';
+$LANG['LATE_INT'] = 'Late Interval';
 
 $LANG['PAGINATION_FIRST'] = 'First';
 $LANG['LAST'] = 'last';
@@ -63,7 +70,7 @@ $LANG['MAP_HEADER'] = 'Map';
 $LANG['MAP_DISPLAY'] = 'Display coordinates in Map';
 $LANG['MAP_DESCRIPTION'] = 'The maps feature provides users an interactive map that can pan (by dragging the mouse) and zoom (by using the mouse wheel).
 	Collection points are displayed as colored markers that when clicked on, displays the full information for that collection. When multiple species are queried
-	(separated by semi-colons), different colored markers denote each individual species.';
+	(separated by commas or semicolons), different colored markers denote each individual species.';
 $LANG['KML_HEADER'] = 'KML';
 $LANG['KML_DESCRIPTION'] = 'This creates an KML file for use in Google Earth or any other application using KML files.';
 $LANG['KML_EXTRA'] = 'Add Extra Fields';
@@ -82,4 +89,5 @@ $LANG['SEE_MAP_POINT'] = 'See map point';
 $LANG['RECORD_COUNT_EXCEEDS_LIMIT'] = 'Record count exceeds limit';
 $LANG['NO_RECORDS'] = 'No records found matching the query';
 $LANG['ASSOCIATIONS'] = 'Associations';
+$LANG['GEO_CONTEXT'] = 'Geological Context';
 ?>

@@ -12,6 +12,9 @@ $LANG['SEARCH_RES_LIST'] = 'Resultados da Pesquisa (Lista)';
 $LANG['NAV_SPECIMEN_LIST'] = 'Registros de Amostras';
 $LANG['TABLE_DISPLAY'] = 'Exibição da Tabela';
 $LANG['LIST_DISPLAY'] = 'Exibição da Lista';
+$LANG['ALL_COLLECTIONS'] = 'Todas as coleções';
+$LANG['ALL_SPECIMEN_COLLECTIONS'] = 'Todas as amostras';
+$LANG['ALL_OBSERVATION_COLLECTIONS'] = 'Todas as observações';
 $LANG['SHOW_ALL'] = 'mostrar tudo';
 $LANG['DATASET'] = 'Conjunto de Dados';
 $LANG['TAXA'] = 'Taxa';
@@ -63,7 +66,7 @@ $LANG['MAP_HEADER'] = 'Mapa';
 $LANG['MAP_DISPLAY'] = 'Exibir coordenadas no mapa';
 $LANG['MAP_DESCRIPTION'] = 'O recurso de mapas fornece aos usuários um mapa interativo que pode ser panorâmico (arrastando o mouse) e zoom (usando a roda do mouse).
 	Os pontos de coleta são exibidos como marcadores coloridos que, quando clicados, exibem as informações completas daquela coleta. Quando múltiplas espécies são consultadas
-	(separadas por ponto e vírgula), marcadores coloridos diferentes indicam cada espécie individual.';
+	(separados por vírgulas ou pontos e vírgulas), marcadores coloridos diferentes indicam cada espécie individual.';
 $LANG['KML_HEADER'] = 'KML';
 $LANG['KML_DESCRIPTION'] = 'Isso cria um arquivo KML para uso no Google Earth ou qualquer outro aplicativo que use arquivos KML.';
 $LANG['KML_EXTRA'] = 'Adicionar Campos Extras';
@@ -82,4 +85,5 @@ $LANG['SEE_MAP_POINT'] = 'Ver ponto do mapa';
 $LANG['RECORD_COUNT_EXCEEDS_LIMIT'] = 'A contagem de registros excede o limite';
 $LANG['NO_RECORDS'] = 'Nenhum registro encontrado correspondente à consulta';
 $LANG['ASSOCIATIONS'] = 'Recursos Relacionados';
+$LANG['GEO_CONTEXT'] = 'Contexto Geológico';
 ?>

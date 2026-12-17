@@ -1,4 +1,5 @@
 <?php
+
 /**
  * This file is part of PHPWord - A pure PHP library for reading and writing
  * word processing documents.
@@ -440,7 +441,8 @@ class Image extends AbstractElement
             $imageData = @getimagesize($this->source);
         }
         if (!is_array($imageData)) {
-            throw new InvalidImageException(sprintf('Invalid image: %s', $this->source));
+            //throw new InvalidImageException(sprintf('Invalid image: %s', $this->source));
+        	throw new InvalidImageException('Invalid image');
         }
         [$actualWidth, $actualHeight, $imageType] = $imageData;
 

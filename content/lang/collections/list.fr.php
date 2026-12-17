@@ -12,6 +12,9 @@ $LANG['SEARCH_RES_LIST'] = 'Résultats de Recherche (Liste)';
 $LANG['NAV_SPECIMEN_LIST'] = 'Dossiers de Spécimens';
 $LANG['TABLE_DISPLAY'] = 'Affichage du Tableau';
 $LANG['LIST_DISPLAY'] = 'Affichage de Liste';
+$LANG['ALL_COLLECTIONS'] = 'Toutes les collections';
+$LANG['ALL_SPECIMEN_COLLECTIONS'] = 'Tous les spécimens';
+$LANG['ALL_OBSERVATION_COLLECTIONS'] = 'Toutes les observations';
 $LANG['SHOW_ALL'] = 'Afficher Tout';
 $LANG['DATASET'] = 'Jeu de Donnés';
 $LANG['TAXA'] = 'Taxons';
@@ -31,10 +34,14 @@ $LANG['SCINAME'] = 'Nom Scientifique';
 $LANG['COLLECTOR'] = 'Collectionneur';
 $LANG['NUMBER'] = 'Numéro du Collecteur';
 $LANG['EVENT_DATE'] = 'Date';
+$LANG['EVENT_TIME'] = 'Heure de l\'événement';
 $LANG['COUNTRY'] = 'Pays';
 $LANG['STATE_PROVINCE'] = 'État/province';
 $LANG['COUNTY'] = 'Comté';
 $LANG['ELEVATION'] = 'Élévation';
+$LANG['FORMATION'] = 'Formation';
+$LANG['EARLY_INT'] = 'Intervalle Précoce';
+$LANG['LATE_INT'] = 'Intervalle Tardif';
 
 $LANG['PAGINATION_FIRST'] = 'Premiers';
 $LANG['LAST'] = 'dernier';
@@ -63,7 +70,7 @@ $LANG['MAP_HEADER'] = 'Carte';
 $LANG['MAP_DISPLAY'] = 'Afficher les coordonnées sur la carte';
 $LANG['MAP_DESCRIPTION'] = 'La fonctionnalité de cartes fournit aux utilisateurs une carte interactive qui peut se déplacer (en faisant glisser la souris) et zoomer (en utilisant la molette de la souris).
 	Les points de collecte sont affichés sous forme de marqueurs colorés qui, une fois cliqués, affichent toutes les informations sur cette collection. Lorsque plusieurs espèces sont interrogées
-	(séparées par des points-virgules), des marqueurs de couleurs différentes désignent chaque espèce individuelle.';
+	(séparés par des virgules ou des points-virgules), des marqueurs de couleurs différentes désignent chaque espèce individuelle.';
 $LANG['KML_HEADER'] = 'KML';
 $LANG['KML_DESCRIPTION'] = 'Cela crée un fichier KML à utiliser dans Google Earth ou toute autre application utilisant des fichiers KML.';
 $LANG['KML_EXTRA'] = 'Ajouter Champs Supplémentaires';
@@ -82,4 +89,5 @@ $LANG['SEE_MAP_POINT'] = 'Voir le point sur la carte';
 $LANG['RECORD_COUNT_EXCEEDS_LIMIT'] = 'Le nombre d\'enregistrements dépasse la limite';
 $LANG['NO_RECORDS'] = 'Aucun enregistrement trouvé correspondant à la requête';
 $LANG['ASSOCIATIONS'] = 'Ressources Associées';
+$LANG['GEO_CONTEXT'] = 'Contexte Géologique';
 ?>

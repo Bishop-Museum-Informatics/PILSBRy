@@ -1,9 +1,10 @@
 <?php
 include_once('../../config/symbini.php');
 include_once($SERVER_ROOT . '/classes/TaxonomyEditorManager.php');
-if ($LANG_TAG != 'en' && file_exists($SERVER_ROOT . '/content/lang/taxa/taxonomy/taxoneditor.' . $LANG_TAG . '.php'))
-	include_once($SERVER_ROOT . '/content/lang/taxa/taxonomy/taxoneditor.' . $LANG_TAG . '.php');
-else include_once($SERVER_ROOT . '/content/lang/taxa/taxonomy/taxoneditor.en.php');
+include_once($SERVER_ROOT . '/classes/utilities/Language.php');
+
+Language::load('taxa/taxonomy/taxoneditor');
+
 header("Content-Type: text/html; charset=" . $CHARSET);
 
 if (!$SYMB_UID) header('Location: ' . $CLIENT_ROOT . '/profile/index.php?refurl=../taxa/taxonomy/taxoneditor.php?' . htmlspecialchars($_SERVER['QUERY_STRING'], ENT_QUOTES));
@@ -196,7 +197,7 @@ if ($isEditor) {
 					<li><a href="taxonomychildren.php?tid=<?= $tid . '&taxauthid=' . $taxAuthId ?>"><?= $LANG['CHILDREN_TAXA'] ?></a></li>
 					<li><a href="taxonomydelete.php?tid=<?= $tid ?>&genusstr=<?= htmlspecialchars($taxonEditorObj->getUnitName1(), ENT_COMPAT | ENT_HTML401 | ENT_SUBSTITUTE); ?>"><?= $LANG['DELETE'] ?></a></li>
 				</ul>
-				<div id="editorDiv" style="height:400px;">
+				<div id="editorDiv" style="min-height:500px;">
 					<div style="float:right;cursor:pointer;" onclick="toggleEditFields()" title="<?= $LANG['TOGGLE_TAXON_EDITING'] ?>">
 						<img style='width:1.3em;border:0px;' src='../../images/edit.png' />
 					</div>
@@ -241,7 +242,16 @@ if ($isEditor) {
 								<select id="unitind1-select" name="unitind1">
 									<option value=""></option>
 									<option value="&#215;" <?php echo ($unitInd1 && (mb_ord($unitInd1) == 215 || strtolower($unitInd1) == 'x') ? 'selected' : ''); ?>>&#215;</option>
-									<option value="&#8224;" <?php echo ($unitInd1 && mb_ord($unitInd1) == 8224 ? 'selected' : ''); ?>>&#8224;</option>
+									<?php
+									if(!empty($GLOBALS['ACTIVATE_PALEO_DAGGER'])) {
+										echo '<option value="&#8224;" ' . ($unitInd1 && mb_ord($unitInd1) == 8224 ? 'selected' : '') . '>&#8224;</option>';
+									}
+									else{
+										if($unitInd1 && mb_ord($unitInd1) == 8224){
+											echo '<option value="&#8224;" selected>&#8224;</option>';
+										}
+									}
+									?>
 								</select>
 								<input type="text" id="unitname1" name="unitname1" style="width:300px;border-style:inset;" value="<?php echo $taxonEditorObj->getUnitName1(); ?>" />
 							</div>
@@ -371,7 +381,7 @@ if ($isEditor) {
 						</div>
 					</form>
 				</div>
-				<div id="taxonstatusdiv" style="min-height:400px;">
+				<div id="taxonstatusdiv" style="min-height:500px;">
 					<fieldset style="width:95%;">
 						<legend><b><?php echo $LANG['TAX_PLACEMENT']; ?></b></legend>
 						<div style="padding:3px 7px;margin:-12px -10px 5px 0px;float:right;">
@@ -687,7 +697,7 @@ if ($isEditor) {
 					</fieldset>
 				</div>
 				<!--end pils edit-->
-				<div id="hierarchydiv" style="height:400px;">
+				<div id="hierarchydiv" style="min-height:500px;">
 					<fieldset style="width:420px;padding:25px;">
 						<legend><b><?php echo $LANG['QUERY_HIERARCHY']; ?></b></legend>
 						<div style="float:right;" title="<?php echo $LANG['REBUILD_HIERARCHY']; ?>">

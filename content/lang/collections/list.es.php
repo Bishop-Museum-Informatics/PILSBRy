@@ -12,6 +12,9 @@ $LANG['SEARCH_RES_LIST'] = 'Resultados de Búsqueda (Lista)';
 $LANG['NAV_SPECIMEN_LIST'] = 'Registros de Ejemplares';
 $LANG['TABLE_DISPLAY'] = 'Mostrar Tabla';
 $LANG['LIST_DISPLAY'] = 'Mostrar Lista';
+$LANG['ALL_COLLECTIONS'] = 'Todas las colecciones';
+$LANG['ALL_SPECIMEN_COLLECTIONS'] = 'Todos los registros de ejemplares';
+$LANG['ALL_OBSERVATION_COLLECTIONS'] = 'Todas las observaciones';
 $LANG['SHOW_ALL'] = 'mostrar todo';
 $LANG['DATASET'] = 'Conjunto de Datos';
 $LANG['TAXA'] = 'Taxa';
@@ -31,10 +34,14 @@ $LANG['SCINAME'] = 'Nombre Científico';
 $LANG['COLLECTOR'] = 'Colector';
 $LANG['EVENT_DATE'] = 'Fecha';
 $LANG['NUMBER'] = 'Número de Colecta';
+$LANG['EVENT_TIME'] = 'Hora del evento';
 $LANG['COUNTRY'] = 'País';
 $LANG['STATE_PROVINCE'] = 'Estado/Provincia';
 $LANG['COUNTY'] = 'Condado';
 $LANG['ELEVATION'] = 'Elevación';
+$LANG['FORMATION'] = 'Formación';
+$LANG['EARLY_INT'] = 'Intervalo Temprano';
+$LANG['LATE_INT'] = 'Intervalo Tardío';
 
 $LANG['PAGINATION_FIRST'] = 'Primero';
 $LANG['LAST'] = 'último';
@@ -63,7 +70,7 @@ $LANG['MAP_HEADER'] = 'Mapa';
 $LANG['MAP_DISPLAY'] = 'Mostrar coordenadas en Mapa';
 $LANG['MAP_DESCRIPTION'] = 'La función de mapas proporciona a los usuarios un mapa interactivo que puede desplazarse (arrastrando el mouse) y hacer zoom (usando la rueda del mouse).
 	Los puntos de recopilación se muestran como marcadores de colores que, al hacer clic en ellos, muestran la información completa de esa colección. Cuando se consultan varias especies
-	(separadas por punto y coma), marcadores de diferentes colores indican cada especie individual.';
+	(separadas por coma o punto y coma), marcadores de diferentes colores indican cada especie individual.';
 $LANG['KML_HEADER'] = 'KML';
 $LANG['KML_DESCRIPTION'] = 'Esto crea un archivo KML para usar en Google Earth o cualquier otra aplicación que utilice archivos KML.';
 $LANG['KML_EXTRA'] = 'Agregar Campos Adicionales';
@@ -82,4 +89,5 @@ $LANG['SEE_MAP_POINT'] = 'Ver punto del mapa';
 $LANG['RECORD_COUNT_EXCEEDS_LIMIT'] = 'El recuento de registros supera el límite';
 $LANG['NO_RECORDS'] = 'No se encontraron registros que coincidan con la consulta';
 $LANG['ASSOCIATIONS'] = 'Recursos Relacionados';
+$LANG['GEO_CONTEXT'] = 'Contexto Geológico';
 ?>
